@@ -1,0 +1,10 @@
+[project]
+name = "airflow-hybrid-incident-command-poc"
+version = "1.0.0"
+description = "Read-Only Apache Airflow + Hybrid Mainframe-Triggered Batch Observability & Incident-Command POC (Synthetic Northstar Retail & Logistics Demo)"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["tests"]
+addopts = "-v --tb=short"
